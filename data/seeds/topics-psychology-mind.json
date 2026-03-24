@@ -1,0 +1,157 @@
+{
+  "category": "Psychology & Mind",
+  "language": "en",
+  "totalTopics": 100,
+  "series": [
+    {
+      "name": "Law of Attraction & Manifestation",
+      "topics": [
+        { "id": "t001", "title": "The Law of Attraction — Imagination Is Weak, but Memory Is Powerful", "angle": "Why recall beats visualization for manifesting", "status": "produced" },
+        { "id": "t002", "title": "Why 95% of Affirmations Don't Work — And What to Do Instead", "angle": "Subconscious resistance to forced affirmations" },
+        { "id": "t003", "title": "The 'Remember When' Technique That Rewires Your Brain", "angle": "Neville Goddard's method explained with neuroscience" },
+        { "id": "t004", "title": "How to Manifest by Rewriting Your Past", "angle": "Image rescripting and memory reconsolidation" },
+        { "id": "t005", "title": "The Science Behind 'Acting As If' — Why It Actually Works", "angle": "Mirror neurons and identity shifting" },
+        { "id": "t006", "title": "Why Your Subconscious Sabotages Everything You Want", "angle": "Conflict between conscious goals and subconscious programming" },
+        { "id": "t007", "title": "The One Feeling That Blocks All Manifestation", "angle": "How desperation creates resistance" },
+        { "id": "t008", "title": "How to Let Go Without Giving Up — The Paradox of Manifestation", "angle": "Detachment vs indifference" }
+      ]
+    },
+    {
+      "name": "Cognitive Biases & Mental Traps",
+      "topics": [
+        { "id": "t009", "title": "12 Cognitive Biases That Secretly Control Your Life", "angle": "Overview of the most impactful biases" },
+        { "id": "t010", "title": "Why You Always Think You're Right — Confirmation Bias Explained", "angle": "How your brain filters reality" },
+        { "id": "t011", "title": "The Dunning-Kruger Effect — Why Ignorance Feels Like Confidence", "angle": "The dangerous gap between competence and confidence" },
+        { "id": "t012", "title": "Sunk Cost Fallacy — Why You Can't Let Go of Bad Decisions", "angle": "Why we stay in dead-end situations" },
+        { "id": "t013", "title": "The Anchoring Effect — How First Impressions Hijack Your Judgment", "angle": "Numbers, prices, and first encounters" },
+        { "id": "t014", "title": "Survivorship Bias — The Hidden Reason Success Advice Fails", "angle": "We only see winners, never the graveyard" },
+        { "id": "t015", "title": "The Spotlight Effect — Nobody Is Watching You as Much as You Think", "angle": "Social anxiety and self-consciousness" },
+        { "id": "t016", "title": "Why You Fear Losing More Than You Enjoy Winning — Loss Aversion", "angle": "Kahneman's prospect theory simplified" },
+        { "id": "t017", "title": "The Halo Effect — Why Attractive People Seem Smarter", "angle": "How one trait colors everything" },
+        { "id": "t018", "title": "Availability Heuristic — Why You Overestimate Rare Dangers", "angle": "Media, fear, and probability blindness" }
+      ]
+    },
+    {
+      "name": "Neuroscience of Success",
+      "topics": [
+        { "id": "t019", "title": "Your Brain Has a Delete Button — Here's How to Use It", "angle": "Synaptic pruning and neuroplasticity" },
+        { "id": "t020", "title": "How Your Brain Decides What's Possible — The Reticular Activating System", "angle": "Why you see what you focus on" },
+        { "id": "t021", "title": "Dopamine Is Not About Pleasure — It's About Prediction", "angle": "Reward prediction error and motivation" },
+        { "id": "t022", "title": "Why Your Brain Hates Change — And How to Trick It", "angle": "Homeostasis and the comfort zone" },
+        { "id": "t023", "title": "The 90-Second Rule That Can Change Your Emotional Life", "angle": "Jill Bolte Taylor's neuroanatomy of emotions" },
+        { "id": "t024", "title": "How Sleep Literally Rewires Your Brain", "angle": "Memory consolidation and emotional processing" },
+        { "id": "t025", "title": "Mirror Neurons — Why You Become Like the People Around You", "angle": "Neural basis of empathy and social contagion" },
+        { "id": "t026", "title": "The Default Mode Network — What Your Brain Does When You Do Nothing", "angle": "Daydreaming, creativity, and self-reflection" },
+        { "id": "t027", "title": "Why Stress Makes You Stupid — Cortisol and Decision Making", "angle": "Prefrontal cortex shutdown under stress" },
+        { "id": "t028", "title": "How to Enter Flow State on Command", "angle": "Neuroscience of peak performance" }
+      ]
+    },
+    {
+      "name": "Habits & Behavioral Psychology",
+      "topics": [
+        { "id": "t029", "title": "The 2-Minute Rule That Builds Any Habit", "angle": "James Clear's atomic habits simplified" },
+        { "id": "t030", "title": "Why Willpower Is a Myth — And What Actually Works", "angle": "Ego depletion debunked, environment design" },
+        { "id": "t031", "title": "The Habit Loop — Cue, Routine, Reward Explained", "angle": "Charles Duhigg's framework" },
+        { "id": "t032", "title": "Why It Takes 66 Days (Not 21) to Form a Habit", "angle": "UCL research on habit formation" },
+        { "id": "t033", "title": "Identity-Based Habits — Become the Person, Then Do the Thing", "angle": "Behavior follows identity, not goals" },
+        { "id": "t034", "title": "The Compound Effect — How Tiny Choices Create Massive Results", "angle": "1% improvement math over time" },
+        { "id": "t035", "title": "Why Breaking Bad Habits Is Harder Than Building Good Ones", "angle": "Neural pathways and extinction vs formation" },
+        { "id": "t036", "title": "Decision Fatigue — Why Successful People Wear the Same Clothes", "angle": "Automating decisions to save mental energy" },
+        { "id": "t037", "title": "The Zeigarnik Effect — Why Unfinished Tasks Haunt Your Mind", "angle": "Open loops and mental clutter" },
+        { "id": "t038", "title": "Temptation Bundling — The Trick to Enjoying Boring Tasks", "angle": "Pairing pleasure with productive activities" }
+      ]
+    },
+    {
+      "name": "Emotional Intelligence & Self-Awareness",
+      "topics": [
+        { "id": "t039", "title": "Why You Feel Empty Even When Life Is Good", "angle": "Hedonic adaptation and meaning vs pleasure" },
+        { "id": "t040", "title": "The Difference Between Reacting and Responding", "angle": "Emotional regulation and the pause" },
+        { "id": "t041", "title": "Why We Push Away the People We Love Most", "angle": "Attachment theory and fear of vulnerability" },
+        { "id": "t042", "title": "Emotional Granularity — The Superpower of Naming Your Feelings", "angle": "Lisa Feldman Barrett's research" },
+        { "id": "t043", "title": "Why Overthinking Is a Trauma Response", "angle": "Hypervigilance and the anxious mind" },
+        { "id": "t044", "title": "The Psychology of Jealousy — What It Really Tells You", "angle": "Jealousy as an unmet need detector" },
+        { "id": "t045", "title": "Why Some People Can't Accept Compliments", "angle": "Cognitive dissonance and low self-worth" },
+        { "id": "t046", "title": "The 4 Attachment Styles That Explain Every Relationship", "angle": "Secure, anxious, avoidant, disorganized" },
+        { "id": "t047", "title": "Emotional Contagion — Why Other People's Moods Are Contagious", "angle": "Neural synchronization in social groups" },
+        { "id": "t048", "title": "Why Crying Actually Makes You Stronger", "angle": "Biochemistry of tears and emotional release" }
+      ]
+    },
+    {
+      "name": "Stoic Philosophy & Ancient Wisdom",
+      "topics": [
+        { "id": "t049", "title": "Marcus Aurelius — 10 Rules for a Powerful Mind", "angle": "Meditations key principles animated" },
+        { "id": "t050", "title": "The Dichotomy of Control — The Most Powerful Idea Ever", "angle": "Epictetus on what you can and cannot control" },
+        { "id": "t051", "title": "Amor Fati — How to Love Everything That Happens to You", "angle": "Nietzsche meets Stoicism" },
+        { "id": "t052", "title": "Memento Mori — Why Thinking About Death Makes Life Better", "angle": "Death awareness and urgency" },
+        { "id": "t053", "title": "The Obstacle Is the Way — How Problems Become Opportunities", "angle": "Ryan Holiday's framework from Marcus Aurelius" },
+        { "id": "t054", "title": "Seneca's Letters — 7 Lessons for Modern Life", "angle": "Time, anger, and tranquility" },
+        { "id": "t055", "title": "Why the Stoics Were the Original Psychologists", "angle": "CBT's roots in Stoic philosophy" },
+        { "id": "t056", "title": "Negative Visualization — The Counterintuitive Path to Gratitude", "angle": "Premeditatio malorum technique" },
+        { "id": "t057", "title": "The Practicing Stoic — Daily Exercises for Mental Strength", "angle": "Practical Stoic morning and evening routines" },
+        { "id": "t058", "title": "Epictetus Was a Slave — How He Became the Freest Man Alive", "angle": "Freedom through mindset, not circumstance" }
+      ]
+    },
+    {
+      "name": "Dark Psychology & Persuasion",
+      "topics": [
+        { "id": "t059", "title": "6 Weapons of Influence — Robert Cialdini's Persuasion Science", "angle": "Reciprocity, scarcity, authority, etc." },
+        { "id": "t060", "title": "How Narcissists Manipulate You Without You Knowing", "angle": "Love bombing, gaslighting, devaluation cycle" },
+        { "id": "t061", "title": "The Benjamin Franklin Effect — How to Make Enemies Like You", "angle": "Cognitive dissonance in relationships" },
+        { "id": "t062", "title": "Why Smart People Fall for Scams — The Psychology of Deception", "angle": "Authority bias and cognitive load" },
+        { "id": "t063", "title": "The Dark Triad — Narcissism, Machiavellianism, Psychopathy", "angle": "How to recognize these traits" },
+        { "id": "t064", "title": "How Social Media Hijacks Your Brain's Reward System", "angle": "Variable reward schedules and dopamine" },
+        { "id": "t065", "title": "The Foot-in-the-Door Technique — Small Yes Leads to Big Yes", "angle": "Compliance escalation psychology" },
+        { "id": "t066", "title": "Why We Obey Authority Even When It's Wrong — Milgram's Experiment", "angle": "Obedience and moral agency" },
+        { "id": "t067", "title": "Gaslighting Explained — How to Know If It's Happening to You", "angle": "Signs, tactics, and recovery" },
+        { "id": "t068", "title": "The Psychology of Cults — Why Normal People Join Them", "angle": "Group identity and thought reform" }
+      ]
+    },
+    {
+      "name": "Motivation & Purpose",
+      "topics": [
+        { "id": "t069", "title": "Why Motivation Fades — And What Replaces It", "angle": "Discipline, systems, and identity" },
+        { "id": "t070", "title": "The Psychology of Procrastination — It's Not About Laziness", "angle": "Emotional regulation failure" },
+        { "id": "t071", "title": "Ikigai — The Japanese Secret to a Long and Meaningful Life", "angle": "Finding purpose at the intersection" },
+        { "id": "t072", "title": "Why Comfort Is the Enemy of Growth", "angle": "Yerkes-Dodson law and optimal anxiety" },
+        { "id": "t073", "title": "Learned Helplessness — Why You've Stopped Trying", "angle": "Seligman's research and breaking free" },
+        { "id": "t074", "title": "The Power of Intrinsic Motivation — Why Rewards Backfire", "angle": "Deci and Ryan's self-determination theory" },
+        { "id": "t075", "title": "Viktor Frankl's Man's Search for Meaning — 5 Life Lessons", "angle": "Finding meaning in suffering" },
+        { "id": "t076", "title": "Why Setting Goals Makes You Unhappy", "angle": "Process vs outcome, Scott Adams' systems" },
+        { "id": "t077", "title": "The Motivation Myth — Action Comes Before Motivation", "angle": "Behavioral activation principle" },
+        { "id": "t078", "title": "How Boredom Leads to Your Greatest Ideas", "angle": "Default mode network and creativity" }
+      ]
+    },
+    {
+      "name": "Subconscious Mind & Reprogramming",
+      "topics": [
+        { "id": "t079", "title": "Your Subconscious Runs 95% of Your Life — Here's How", "angle": "Conscious vs subconscious processing power" },
+        { "id": "t080", "title": "How to Reprogram Your Subconscious Mind While You Sleep", "angle": "Hypnagogic state and suggestion" },
+        { "id": "t081", "title": "The Power of Self-Talk — Your Brain Believes What You Repeat", "angle": "Inner dialogue and neural pathways" },
+        { "id": "t082", "title": "Why Your Beliefs Create Your Reality — The Placebo Effect", "angle": "Expectation and physiological change" },
+        { "id": "t083", "title": "How Childhood Programming Still Controls Your Adult Life", "angle": "First 7 years and theta brainwaves" },
+        { "id": "t084", "title": "The Reticular Activating System — Your Brain's Search Engine", "angle": "How focus shapes perception" },
+        { "id": "t085", "title": "Cognitive Behavioral Therapy Explained in 10 Minutes", "angle": "Thought → feeling → behavior loop" },
+        { "id": "t086", "title": "How Meditation Actually Changes Your Brain Structure", "angle": "Gray matter, amygdala, and prefrontal cortex" },
+        { "id": "t087", "title": "The Nocebo Effect — How Negative Beliefs Make You Sick", "angle": "Dark side of mind-body connection" },
+        { "id": "t088", "title": "Theta Brainwaves — The Gateway to Your Subconscious", "angle": "Brainwave states and reprogramming windows" }
+      ]
+    },
+    {
+      "name": "Social Psychology & Human Behavior",
+      "topics": [
+        { "id": "t089", "title": "Why People Conform — Asch's Conformity Experiment", "angle": "Social pressure overriding personal judgment" },
+        { "id": "t090", "title": "The Bystander Effect — Why Nobody Helps When Everyone Watches", "angle": "Diffusion of responsibility" },
+        { "id": "t091", "title": "The Stanford Prison Experiment — What It Reveals About Human Nature", "angle": "Situational power over personality" },
+        { "id": "t092", "title": "Why First Impressions Are Made in 7 Seconds", "angle": "Thin-slicing and rapid cognition" },
+        { "id": "t093", "title": "The Psychology of Loneliness — Why Connection Isn't About People", "angle": "Perceived vs actual social isolation" },
+        { "id": "t094", "title": "Why We Compare Ourselves to Others — Social Comparison Theory", "angle": "Festinger's theory in the social media age" },
+        { "id": "t095", "title": "The Pratfall Effect — Why Imperfection Makes You More Likable", "angle": "Vulnerability and relatability" },
+        { "id": "t096", "title": "Groupthink — Why Smart Teams Make Stupid Decisions", "angle": "Challenger disaster and conformity pressure" },
+        { "id": "t097", "title": "The Psychology of Trust — How It's Built and Destroyed", "angle": "Oxytocin, consistency, and betrayal" },
+        { "id": "t098", "title": "Why We Buy Things We Don't Need — Consumer Psychology", "angle": "Scarcity, social proof, and identity" },
+        { "id": "t099", "title": "The Pygmalion Effect — How Expectations Shape Reality", "angle": "Teacher expectations and student performance" },
+        { "id": "t100", "title": "The Paradox of Choice — Why More Options Make You Miserable", "angle": "Barry Schwartz on decision paralysis" }
+      ]
+    }
+  ]
+}
