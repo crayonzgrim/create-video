@@ -39,3 +39,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# remotion
+/out/
+remotion/assets/audio/*
+!remotion/assets/audio/.gitkeep
+
+# video production artifacts
+/data/jobs/
+/public/scenes
+/public/scenes-*
+/public/tts
+/public/tts-*
+/tmp/
