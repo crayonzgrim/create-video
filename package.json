@@ -6,21 +6,46 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "remotion:studio": "remotion studio remotion/index.ts",
+    "remotion:render": "TMPDIR=/Volumes/SSD/crayonzgrim-dev/project/self-create-youtube/tmp remotion render remotion/index.ts YouTubeVideo out/video.mp4",
+    "remotion:render:story": "TMPDIR=/Volumes/SSD/crayonzgrim-dev/project/self-create-youtube/tmp remotion render remotion/index.ts LawOfAttraction out/law-of-attraction.mp4",
+    "remotion:render:dangun": "TMPDIR=/Volumes/SSD/crayonzgrim-dev/project/self-create-youtube/tmp remotion render remotion/index.ts DangunMyth out/dangun-myth.mp4",
+    "remotion:render:brain": "TMPDIR=/Volumes/SSD/crayonzgrim-dev/project/self-create-youtube/tmp remotion render remotion/index.ts BrainDeleteButton out/brain-delete-button.mp4",
+    "remotion:render:jumong": "TMPDIR=/Volumes/SSD/crayonzgrim-dev/project/self-create-youtube/tmp remotion render remotion/index.ts JumongMyth out/jumong-myth.mp4",
+    "remotion:render:dopamine": "TMPDIR=/Volumes/SSD/crayonzgrim-dev/project/self-create-youtube/tmp remotion render remotion/index.ts DopamineTrap out/dopamine-trap.mp4",
+    "remotion:render:overthinking": "TMPDIR=/Volumes/SSD/crayonzgrim-dev/project/self-create-youtube/tmp remotion render remotion/index.ts OverthinkingTrap out/overthinking-trap.mp4",
+    "remotion:thumbnail": "TMPDIR=/Volumes/SSD/crayonzgrim-dev/project/self-create-youtube/tmp remotion still remotion/index.ts Thumbnail out/thumbnail.png"
   },
   "dependencies": {
+    "@remotion/cli": "^4.0.435",
+    "@remotion/media-utils": "^4.0.435",
+    "@remotion/player": "^4.0.435",
+    "@remotion/renderer": "^4.0.435",
+    "get-audio-duration": "^4.0.1",
     "next": "16.1.6",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "remotion": "^4.0.435",
+    "zod": "^4.3.6"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp",
+      "unrs-resolver"
+    ]
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "dotenv": "^17.3.1",
     "eslint": "^9",
     "eslint-config-next": "16.1.6",
     "tailwindcss": "^4",
+    "tsx": "^4.21.0",
     "typescript": "^5"
   }
 }
